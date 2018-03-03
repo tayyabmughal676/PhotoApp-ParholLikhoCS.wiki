@@ -1,5 +1,7 @@
 Welcome to the PhotoApp-ParholLikhoCS wiki!
 
+Series link follow 
+https://www.youtube.com/watch?v=VxzQisgLofg&list=PLnSQRrhVtbdS0ZYjgJ7sDjqC2h7NdAVJw
 Hello(AOA) Guys you are watching Photo App using(Kotlin Android Firebase) Tutorials Series.
 It is a PhotoApp series for everyone who want to learn kotlin Firebase android
 
